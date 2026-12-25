@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<title>岭南甜记门店物料</title>
+<meta name="claude:search" content="糖水小吃店的门店物料管理页面。店长输入数量算出每种料要放多少，记录做了几份、还剩几份和保质期，并管理原料入库、盘点和补货清单。米色和棕色的手机页面，下方五个栏目。" />
+<style>/*CSS*/</style>
+</head>
+<body>
+<!--DEMO-->
+<div id="auth" class="gate" hidden><h1>岭南甜记</h1><p class="hint">门店备料和仓库</p>
+<form id="authForm" class="panel"><label>邮箱<input id="email" type="email" autocomplete="username" /></label><label>密码<input id="password" type="password" autocomplete="current-password" /></label>
+<button class="btn main wide">登录</button><button type="button" id="signup" class="btn ghost wide">新店长注册</button><button type="button" id="forgot" class="link">忘记密码</button><p class="hint" id="authMsg" role="status">注册后要等老板批准才能用。</p></form></div>
+<div id="wait" class="gate" hidden><h1>等老板批准</h1><p><span id="waitMail"></span> 已经注册好，老板在「账号」里批准后就能用。</p><button class="btn main wide" data-a="retry">批准了，进去</button><button class="btn ghost wide" data-a="logout">换个账号</button></div>
+<div id="app" hidden>
+<header><span>岭南甜记</span><button data-a="account">账号</button></header>
+<nav aria-label="主菜单"><button data-a="tab" data-t="today">今日</button><button data-a="tab" data-t="prep">备料</button><button data-a="tab" data-t="done">成品<em id="n-done"></em></button><button data-a="tab" data-t="stock">仓库<em id="n-stock"></em></button><button data-a="tab" data-t="recipe">配方</button></nav>
+<main id="main"></main></div>
+<dialog id="sheet"></dialog><div id="toast" role="status" popover="manual"></div>
+<script>/*JS*/</script>
+</body>
+</html>
